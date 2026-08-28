@@ -1,27 +1,25 @@
-# Felipe Santos Borges
-**Data Analyst | MBA in Financial Modeling | Business Analytics**
+# Hi, I'm Felipe 👋
 
-Welcome to my GitHub profile!  
-I specialize in transforming complex datasets into actionable insights using **SQL**, **Python**, **Tableau**, and **Excel**.  
-I’m passionate about solving business problems through data-driven decision-making.
+I'm a business and data analytics professional based in Charlotte, NC. I turn messy, multi-source data into clear analysis, models, and recommendations that help people make better decisions.
 
-📂 **Portfolio:** [fsborges00.github.io](https://fsborges00.github.io)  
-📧 **Email:** [borges.felipe1705@gmail.com](mailto:borges.felipe1705@gmail.com)  
-🔗 **LinkedIn:** [linkedin.com/in/felipesborges](https://linkedin.com/in/felipesborges)
+My background spans financial advisory, growth analytics, research automation, financial modeling, and building data-backed products.
 
----
+## Selected work
 
-## 🔍 What You'll Find Here
-- **Data Analytics Projects** – Real-world business problems solved through SQL, Python, Tableau, and Excel.
-- **Dashboards & Reports** – Visual storytelling for actionable insights.
-- **Notebooks** – Clean, well-documented Jupyter notebooks.
+- **[Loan Default Risk Analysis](https://fsborges.com/projects/loan-default-risk/):** A SQL-first analysis of 601 personal loans that identified the borrower characteristics most associated with default.
 
----
+- **[CaseTrends](https://fsborges.com/projects/casetrends/):** An AI-assisted immigration intelligence product I built, launched, monetized, and ultimately sunset—covering data ingestion, analysis, authentication, billing, monitoring, and product strategy.
 
-## 📌 Featured Projects
-- **[Coffee Sales Analysis](https://github.com/fsborges00/coffee-sales-analysis)** – Analyzed sales to uncover seasonal trends and growth opportunities.
-- **[Customer Churn Prediction](https://github.com/fsborges00/customer-churn-prediction)** – Built a predictive model to identify at-risk customers.
-- **[Retail Dashboard](https://github.com/fsborges00/retail-dashboard)** – Tableau dashboard analyzing retail performance.
+- **[Disney DCF Valuation](https://fsborges.com/projects/disney-dcf-valuation/):** A five-year pro forma and discounted cash flow model built from Disney's FY2025 financial statements.
 
----
-*Last updated: August 2025*
+## Tools and focus
+
+**Tools:** SQL, Python, Excel, Tableau, R, Git/GitHub
+
+**Focus:** Business intelligence, product and growth analytics, financial modeling, data visualization, and workflow automation
+
+## Elsewhere
+
+- [Portfolio](https://fsborges.com)
+- [Experience and résumé](https://fsborges.com/resume/)
+- [LinkedIn](https://www.linkedin.com/in/felipesborges)
